@@ -63,7 +63,7 @@ TRIPS = [
         "timeline": [("Around 7 AM", "Meet the crew at Hawks Nest Marina."),
                      ("Minutes later", "Lines in along the drop-off off Columbus Point or Devils Point."),
                      ("Through the day", "Troll lures and rigged baits, with teasers and pitch baits ready for marlin."),
-                     ("Afternoon", "Back at the dock to clean the catch and hang the wahoo for photos."),
+                     ("About 3 to 4 PM", "Back at the dock to clean the catch and hang the wahoo for photos."),
                      ("Evening", "Fresh fish for dinner on Cat Island.")],
         "species": ["Blue marlin", "White marlin", "Sailfish", "Wahoo", "Yellowfin tuna", "Mahi-mahi"],
         "fit": [
@@ -73,6 +73,7 @@ TRIPS = [
         ],
         "season": "LOW PROFILE fishes Cat Island from February 26 to May 25. Dates are limited, so check the calendar for what's still open or text us the days you're thinking about.",
         "faq": [
+            ("What time do trips leave and return?", "Trips usually leave Hawks Nest around 7 AM and are back about 3 to 4 PM."),
             ("How many days should we book?", "Most groups fish two to four days. Book each day on the calendar, or text us your dates and we'll help you plan."),
             ("Do we keep the fish?", "Wahoo, tuna and mahi are kept within Bahamian limits. Billfish are released."),
             ("Do I need a fishing license?", "Licensing for charter guests is handled through the boat; we'll confirm what's needed when you book."),
