@@ -8,7 +8,7 @@ no specific open dates ("a few dates left", point to the calendar).
 DOMAIN = "catislandfishing.com"
 SITE = "https://" + DOMAIN
 SITE_NAME = "Cat Island Fishing"
-LOGO_HTML = 'CAT <span>ISLAND</span> FISHING'
+LOGO_HTML = '<img src="/img/ou-mark.svg" alt="Over Under Charters" width="44" height="44">CAT <span>ISLAND</span> FISHING'
 NAV = [("/#island", "The island"), ("/#trip", "The trip"), ("/#plan", "Plan your trip"), ("/#catch", "Catch"), ("/#faq", "FAQ"), ("/#book", "Book")]
 SMS_BODY = "Hi%2C%20I%27m%20interested%20in%20a%20Cat%20Island%20Bahamas%20trip.%20Dates%3A%20%20Group%20size%3A%20"
 OTHERS_HEADING = "LOW PROFILE the rest of the year"

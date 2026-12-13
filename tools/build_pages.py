@@ -85,7 +85,7 @@ def foot(schemas=(), page="page", kind=None):
 </nav>
 
 <footer><div class="wrap">
-  <span>&copy; <span id="yr">{date.today().year}</span> Over Under Charters &middot; {C.SITE_NAME} &middot; {ADDRESS}</span>
+  <span class="oubrand"><img src="/img/ou-mark.svg" alt="" width="28" height="28"><span>&copy; <span id="yr">{date.today().year}</span> Over Under Charters &middot; {C.SITE_NAME} &middot; {ADDRESS}</span></span>
   <span class="footlinks">{triplinks} &middot; <a href="/privacy/">Privacy</a></span>
   <span>{social}</span>
 </div></footer>
