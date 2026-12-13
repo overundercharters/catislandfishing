@@ -1,0 +1,18 @@
+# Old WordPress pages -> new pages
+/fishing-trips/   /trips/cat-island-bahamas-fishing-charter/  301
+/fishing-trips    /trips/cat-island-bahamas-fishing-charter/  301
+/charter-fleet/   /#boat     301
+/charter-fleet    /#boat     301
+/about-us/        /#island   301
+/about-us         /#island   301
+/contact/         /#book     301
+/contact          /#book     301
+/fishing-rates/   https://overundercharters.com/fishing-charters/daily-rates/  301
+/fishing-rates    https://overundercharters.com/fishing-charters/daily-rates/  301
+/maryland-canyon-fishing/  https://njtunacharters.com/  301
+/maryland-canyon-fishing   https://njtunacharters.com/  301
+/mirage-boats/    /          301
+/feed/*           /          301
+/wp-content/*     /          301
+/wp-admin/*       /          301
+/blog/*           /          301
